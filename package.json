@@ -1,0 +1,19 @@
+{
+  "name": "kaizen-studio-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site institucional e comercial do Kaizen Studio.",
+  "scripts": {
+    "build": "echo \"Projeto estatico: nenhum build necessario.\"",
+    "start": "python -m http.server 4173"
+  },
+  "keywords": [
+    "kaizen-studio",
+    "site",
+    "apps",
+    "automacao-ia",
+    "produtos-digitais"
+  ],
+  "author": "Kaizen Studio",
+  "license": "UNLICENSED"
+}

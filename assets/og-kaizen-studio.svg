@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Kaizen Studio</title>
+  <desc id="desc">Imagem social do Kaizen Studio com fundo escuro premium e detalhes luminosos.</desc>
+  <defs>
+    <radialGradient id="purple" cx="22%" cy="10%" r="70%">
+      <stop offset="0%" stop-color="#9b5cff" stop-opacity=".45"/>
+      <stop offset="62%" stop-color="#9b5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue" cx="84%" cy="16%" r="62%">
+      <stop offset="0%" stop-color="#32d5ff" stop-opacity=".34"/>
+      <stop offset="68%" stop-color="#32d5ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" x2="100%">
+      <stop offset="0%" stop-color="#f7c86b"/>
+      <stop offset="100%" stop-color="#ffdf9a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#080914"/>
+  <rect width="1200" height="630" fill="url(#purple)"/>
+  <rect width="1200" height="630" fill="url(#blue)"/>
+  <rect x="78" y="76" width="1044" height="478" rx="22" fill="#ffffff" opacity=".055" stroke="#ffffff" stroke-opacity=".16"/>
+  <rect x="116" y="120" width="86" height="86" rx="18" fill="#ffffff" opacity=".08" stroke="#f7c86b" stroke-opacity=".55"/>
+  <text x="159" y="177" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" font-weight="800" fill="#f7c86b">K</text>
+  <text x="116" y="294" font-family="Arial, sans-serif" font-size="78" font-weight="800" fill="#f6f7fb">Kaizen Studio</text>
+  <text x="116" y="356" font-family="Arial, sans-serif" font-size="32" font-weight="600" fill="#aeb4c7">Apps, sites e soluções digitais.</text>
+  <text x="116" y="438" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="url(#gold)">Ideia → Produto → Crescimento</text>
+</svg>
